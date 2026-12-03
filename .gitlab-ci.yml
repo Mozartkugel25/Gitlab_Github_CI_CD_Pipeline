@@ -1,0 +1,8 @@
+stages:
+  - validate
+
+php_syntax_check:
+  stage: validate
+  image: php:8.2-cli
+  script:
+    - php -l public/index.php
